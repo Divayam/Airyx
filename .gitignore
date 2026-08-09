@@ -1,0 +1,17 @@
+# Environment variables — never commit secrets
+.env
+frontend/.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# App data
+backend/uploads/
